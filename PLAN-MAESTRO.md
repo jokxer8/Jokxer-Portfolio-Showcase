@@ -1,5 +1,7 @@
 # Plan Maestro público · Jokxer.dev y Jokxer Collaborators
 
+[Vista visual: Cómo evolucionó el portafolio](README.md#cómo-evolucionó-el-portafolio)
+
 [Inicio](README.md) · [Jokxer.dev](https://jokxer.dev/) · [Hitos de Collaborators](docs/jokxer-collaborators/MILESTONES.md) · [Hoja de ruta](docs/jokxer-collaborators/ROADMAP.md)
 
 ## Propósito y alcance

@@ -48,6 +48,14 @@ El mapa distingue lo que el visitante recorre de los servicios que mantienen la 
 
 La interfaz utiliza secciones independientes, navegación adaptable a móviles, animaciones moderadas y una paleta que distingue cada área. El desarrollo emplea tecnologías actuales de frontend, entre ellas React y TypeScript.
 
+## Cómo evolucionó el portafolio
+
+![Portafolio publicado, invitación y acceso al panel probados con una cuenta, mejoras administrativas documentadas y perfiles públicos como fase futura.](./assets/diagramas/secuencia-de-desarrollo-web.svg)
+
+La línea de desarrollo complementa el mapa del sitio y el flujo de acceso. El panel es privado; las pruebas documentadas no acreditan la recepción de todos los avisos ni la publicación de perfiles.
+
+[Mapa de la web](#mapa-de-la-web) · [Evidencia de Collaborators](docs/jokxer-collaborators/MILESTONES.md#flujos-de-prueba)
+
 ## Estado del proyecto
 
 El [registro de hitos](docs/jokxer-collaborators/MILESTONES.md#flujos-de-prueba) es la referencia pública para seguir qué se comprobó en Collaborators. La implementación y los procedimientos operativos se documentan por separado en el repositorio privado.
