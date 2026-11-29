@@ -1,6 +1,6 @@
 # Jokxer Collaborators — registro público de desarrollo
 
-> **Corte: 21 de noviembre de 2026.** La Fase 2 está implementada según el informe técnico. Se observó el panel privado con una cuenta de prueba activa. La prueba operativa de suspensión sigue pendiente. El módulo no está abierto al público.
+> **Corte: 28 de noviembre de 2026 (Santo Domingo; 29 de noviembre UTC).** Fase 2 implementada y revisada; módulo privado. Recuperación y suspensión siguen pendientes de prueba operativa.
 
 **Jokxer Collaborators** es un módulo privado en desarrollo dentro de [jokxer.dev](https://jokxer.dev/) para que colaboradores invitados gestionen un perfil profesional. La administración controla las cuentas. Las herramientas para proyectos, recursos, revisión editorial y publicación pública pertenecen a fases futuras.
 
@@ -31,6 +31,8 @@
 | --- | --- |
 | Fase 1: auditoría y arquitectura | Completada según documentación |
 | Fase 2: identidad, invitaciones, paneles y controles de datos | Implementada según informe técnico |
+| Revisión del panel | Búsqueda, filtro, confirmaciones y fecha de incorporación documentados |
+| Nuevos avisos | Implementados; recepción pendiente de verificar |
 | Acceso al panel privado con cuenta de prueba | Observado visualmente |
 | Prueba operativa de suspensión y bloqueo de sesión | **Pendiente** |
 | Invitación de prueba | Recibida y activada; no valida la recuperación por correo |

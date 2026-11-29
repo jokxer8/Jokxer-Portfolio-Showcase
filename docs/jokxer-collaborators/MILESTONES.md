@@ -1,6 +1,6 @@
 # Hitos y evidencias — Jokxer Collaborators
 
-_Corte documental: 21 de noviembre de 2026._
+_Corte documental: 28 de noviembre de 2026 (Santo Domingo; 29 de noviembre UTC)._
 
 Los detalles de implementación y resultados de pruebas de seguridad proceden del informe del entorno de desarrollo. La observación de la interfaz procede de una captura del panel privado con una cuenta de prueba. Estas evidencias no equivalen a una auditoría independiente ni a un lanzamiento en producción.
 
@@ -26,6 +26,12 @@ Los detalles de implementación y resultados de pruebas de seguridad proceden de
 - Rutas privadas compatibles con acceso directo, refresh e historial.
 - Medidas contra abuso en el formulario de contacto.
 - Typecheck, lint y build reportados como correctos.
+
+## Revisión de Fase 2
+
+**Se incorporaron** búsqueda en el panel, filtro de auditoría, confirmaciones para acciones delicadas y fecha de incorporación. También se añadieron avisos de activación, suspensión y reactivación, y una acción compensatoria si falla un alta.
+
+Están documentados en la implementación; Bolt reportó el redespliegue y sus verificaciones de calidad. Eso no sustituye comprobar los avisos en el buzón ni validar recuperación o suspensión con una cuenta de prueba. No hay directorio ni perfiles públicos.
 
 ## Validación operativa observada
 

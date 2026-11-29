@@ -62,7 +62,7 @@ Este repositorio presenta el proyecto en términos generales. El código fuente 
 
 **Jokxer Collaborators** es un módulo privado en desarrollo dentro de jokxer.dev para que colaboradores invitados administren un perfil profesional. Las cuentas se crean por invitación y cualquier publicación futura quedará bajo control administrativo.
 
-**Estado documentado:** Fase 2 implementada según el informe técnico; se observó el panel privado con una cuenta de prueba activa. Las pruebas de seguridad de base de datos, typecheck, lint y build fueron reportadas como satisfactorias. **Queda pendiente probar la suspensión de una cuenta**, incluida la revocación de la sesión y el bloqueo de reingreso y operaciones directas. Se registró la recepción y activación de una invitación de prueba. La recuperación de acceso por correo y la prueba de suspensión siguen pendientes. El módulo no está abierto al público y aún no publica perfiles.
+**Corte del 28 de noviembre:** amplié el panel con búsqueda, filtro de auditoría y confirmaciones; se incorporaron avisos de cuenta. La evidencia anterior cubre invitación, activación y acceso al panel. Los nuevos avisos, recuperación y suspensión aún requieren comprobación operativa. No hay perfiles públicos.
 
 - [Presentación y estado](docs/jokxer-collaborators/README.md)
 - [Hitos y evidencias](docs/jokxer-collaborators/MILESTONES.md)

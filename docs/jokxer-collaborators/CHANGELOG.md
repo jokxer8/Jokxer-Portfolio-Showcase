@@ -1,5 +1,10 @@
 # Registro público de cambios
 
+## 2026-11-28 (Santo Domingo) · Revisión del panel
+
+- Se añadieron búsqueda, filtro de auditoría, confirmaciones y fecha de incorporación.
+- Se agregaron avisos de cuenta. Su entrega y las pruebas de recuperación y suspensión siguen pendientes.
+
 ## 2026-11-21 — Actualización del estado de validación
 
 - Documentado el acceso visual al panel privado con una cuenta de prueba activa.
