@@ -1,5 +1,7 @@
 # Seguridad, privacidad y alcance público
 
+[Índice de Collaborators](README.md) · [Alcance de las pruebas](MILESTONES.md#flujos-de-prueba) · [Arquitectura](ARCHITECTURE.md)
+
 La seguridad forma parte de los criterios de aceptación del módulo.
 
 ## Políticas del proyecto

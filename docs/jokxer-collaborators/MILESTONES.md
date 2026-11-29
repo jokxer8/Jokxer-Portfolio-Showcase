@@ -1,5 +1,7 @@
 # Hitos y evidencias — Jokxer Collaborators
 
+[Índice de Collaborators](README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Hoja de ruta](ROADMAP.md) · [Seguridad](SECURITY.md)
+
 _Corte documental: 28 de noviembre de 2026 (Santo Domingo; 29 de noviembre UTC)._
 
 Los detalles de implementación y resultados de pruebas de seguridad proceden del informe del entorno de desarrollo. La observación de la interfaz procede de una captura del panel privado con una cuenta de prueba. Estas evidencias no equivalen a una auditoría independiente ni a un lanzamiento en producción.
@@ -32,6 +34,14 @@ Los detalles de implementación y resultados de pruebas de seguridad proceden de
 **Se incorporaron** búsqueda en el panel, filtro de auditoría, confirmaciones para acciones delicadas y fecha de incorporación. También se añadieron avisos de activación, suspensión y reactivación, y una acción compensatoria si falla un alta.
 
 Están documentados en la implementación; Bolt reportó el redespliegue y sus verificaciones de calidad. Eso no sustituye comprobar los avisos en el buzón ni validar recuperación o suspensión con una cuenta de prueba. No hay directorio ni perfiles públicos.
+
+## Cómo leer la evidencia
+
+| Tipo | Qué significa en este caso |
+|---|---|
+| Observado con una cuenta de prueba | Se recibió una invitación, se activó la cuenta y se abrió el panel. |
+| Incorporado en el código | Se añadió búsqueda, filtro, confirmaciones y avisos; su presencia no equivale a validar la entrega del correo ni el efecto de suspender una cuenta. |
+| Previsto | Edición de contenido, aprobación y perfiles públicos son fases posteriores. |
 
 ## Validación operativa observada
 

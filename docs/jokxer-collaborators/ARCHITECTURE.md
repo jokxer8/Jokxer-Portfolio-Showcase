@@ -1,5 +1,7 @@
 # Arquitectura conceptual
 
+[Índice de Collaborators](README.md) · [Casos con evidencia](MILESTONES.md#flujos-de-prueba) · [Fases siguientes](ROADMAP.md)
+
 Jokxer Collaborators se desarrolla como **módulo integrado** en el portafolio existente [jokxer.dev](https://jokxer.dev/), no como sustituto de la web ni como servicio empresarial independiente.
 
 ```text
@@ -15,6 +17,10 @@ jokxer.dev
          ├── Revisión y aprobación editorial (futura)
          └── Notificaciones transaccionales
 ```
+
+## Qué separa la arquitectura
+
+El portafolio abierto y el panel por invitación comparten sitio, no privilegios. Hoy el panel permite entrar con una cuenta invitada; edición de portafolios y aprobación siguen en diseño. Un visitante puede explorar la web sin formar parte del módulo.
 
 ## Diseño
 

@@ -1,5 +1,7 @@
 # Registro público de cambios
 
+[Índice de Collaborators](README.md) · [Hitos y límites](MILESTONES.md) · [Hoja de ruta](ROADMAP.md)
+
 ## 2026-11-28 (Santo Domingo) · Revisión del panel
 
 - Se añadieron búsqueda, filtro de auditoría, confirmaciones y fecha de incorporación.

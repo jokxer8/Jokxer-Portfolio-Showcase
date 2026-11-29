@@ -1,8 +1,10 @@
 # Jokxer Collaborators — registro público de desarrollo
 
+[Volver a la vitrina](../../README.md#jokxer-collaborators) · [Plan Maestro](../../PLAN-MAESTRO.md)
+
 > **Corte: 28 de noviembre de 2026 (Santo Domingo; 29 de noviembre UTC).** Fase 2 implementada y revisada; módulo privado. Recuperación y suspensión siguen pendientes de prueba operativa.
 
-**Jokxer Collaborators** es un módulo privado en desarrollo dentro de [jokxer.dev](https://jokxer.dev/) para que colaboradores invitados gestionen un perfil profesional. La administración controla las cuentas. Las herramientas para proyectos, recursos, revisión editorial y publicación pública pertenecen a fases futuras.
+**Jokxer Collaborators** es un módulo privado en desarrollo dentro de [jokxer.dev](https://jokxer.dev/) para que colaboradores invitados puedan preparar un perfil profesional en una fase posterior. La administración controla las cuentas. Las herramientas para proyectos, recursos, revisión editorial y publicación pública pertenecen a fases futuras.
 
 ## Principios
 

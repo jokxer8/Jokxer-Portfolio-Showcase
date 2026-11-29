@@ -1,5 +1,7 @@
 # Hoja de ruta
 
+[Índice de Collaborators](README.md) · [Hitos y comprobaciones](MILESTONES.md) · [Plan Maestro](../../PLAN-MAESTRO.md)
+
 | Fase | Entrega principal | Situación / condición para avanzar |
 | --- | --- | --- |
 | 1 — Fundación | Diagnóstico, arquitectura y contratos | Completada según documentación |
