@@ -12,7 +12,7 @@ Conoce el sitio publicado y el alcance del módulo privado Jokxer Collaborators.
 
 [🌐 Sitio](https://jokxer.dev/) · [🎨 Diseño](#diseño-y-tecnología) · [👥 Collaborators](#jokxer-collaborators) · [🧪 Evidencia](docs/jokxer-collaborators/MILESTONES.md)
 
-**Ruta de lectura:** [Plan Maestro](PLAN-MAESTRO.md)
+**Ruta de lectura:** [Plan Maestro](PLAN-MAESTRO.md) · [Sitio público y SEO](docs/sitio-web.md)
 
 </div>
 
