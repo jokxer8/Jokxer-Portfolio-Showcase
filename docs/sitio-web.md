@@ -2,6 +2,8 @@
 
 [Volver a la vitrina](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Abrir Jokxer.dev](https://jokxer.dev/)
 
+[Ver mapa de la web](../README.md#mapa-de-la-web).
+
 El portafolio reúne Personal, Profesional, Gamer, Fútbol y Contacto. Conserva una identidad visual por sección; Most Wanted tiene una vista interna desde Gamer. La navegación selecciona secciones dentro de la aplicación y no presenta todas como páginas de búsqueda independientes.
 
 | Tecnología | Qué aporta |

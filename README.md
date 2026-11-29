@@ -22,6 +22,12 @@ Conoce el sitio publicado y el alcance del módulo privado Jokxer Collaborators.
 
 Un portafolio web personal que conecta el perfil profesional, los intereses creativos y varios proyectos en una experiencia adaptable. La propuesta combina una identidad visual propia para cada área con componentes organizados para seguir creciendo.
 
+### Mapa de la web
+
+![Mapa de las cinco secciones de Jokxer.dev y de las funciones de Bolt, Cloudflare, Resend y Search Console.](./assets/diagramas/mapa-jokxer-dev.svg)
+
+El mapa distingue lo que el visitante recorre de los servicios que mantienen la web. [Ver navegación y alcance del SEO](docs/sitio-web.md).
+
 ## De un vistazo
 
 | 🌐 Sitio público | 👥 Collaborators | 🧪 Evidencia |
