@@ -8,7 +8,7 @@ Construir un portafolio web que conecte mi trabajo, intereses y proyectos, y pre
 
 ## Estado actual
 
-**Corte documental:** 26 de noviembre de 2026. Jokxer.dev está publicado y permanece en Bolt. Collaborators sigue cerrado al público. Están documentados **3 de 5 flujos de prueba**: invitación, activación y acceso al panel. Recuperación por correo y suspensión quedan por comprobar.
+**Corte documental:** 28 de noviembre de 2026 (Santo Domingo; 29 de noviembre UTC). Jokxer.dev permanece en Bolt; el piloto de hosting del NAS es independiente. Collaborators sigue privado, sin perfiles publicados. La revisión de Fase 2 amplió la administración y los avisos, pero la evidencia operativa sigue en **3 de 5 flujos** de la misma cuenta de prueba. Recuperación y suspensión no se dan por aprobadas.
 
 ## Historia y decisiones por fase
 
@@ -18,6 +18,7 @@ Construir un portafolio web que conecte mi trabajo, intereses y proyectos, y pre
 | Contacto y SEO | Integré un formulario con correo transaccional y preparé señales para buscadores, como metadatos y sitemap. | No se publican métricas de tráfico ni se supone que toda la web esté indexada. |
 | Identidad de Collaborators | Diseñé la invitación como entrada al panel, sin autorregistro. | Una cuenta de prueba recibió y activó la invitación y entró al panel. |
 | Edición y revisión | Definí la secuencia de perfil, portafolio, revisión y publicación. | Son entregas futuras. No se muestran perfiles públicos de colaboradores. |
+| Revisión de Fase 2 | Búsqueda de colaboradores, filtro de auditoría, confirmaciones, fecha de incorporación y avisos de cuenta. | [Hitos de la revisión](docs/jokxer-collaborators/MILESTONES.md#revisión-de-fase-2); no sube el indicador de flujos. |
 
 ## Tecnologías y para qué las uso
 
@@ -33,7 +34,7 @@ Tailscale se utiliza en la [infraestructura privada de HomeLab](https://github.c
 
 ## Resultados y evidencia
 
-- [Jokxer.dev](https://jokxer.dev/): acceso al portafolio público.
+- [Jokxer.dev](https://jokxer.dev/): portafolio público. [Diseño, navegación y SEO](docs/sitio-web.md).
 - [Hitos y pruebas](docs/jokxer-collaborators/MILESTONES.md#flujos-de-prueba): 3 de 5 flujos con evidencia acotada. Este indicador no es un porcentaje de desarrollo ni un lanzamiento.
 - [Arquitectura](docs/jokxer-collaborators/ARCHITECTURE.md) y [seguridad](docs/jokxer-collaborators/SECURITY.md): diseño y límites del módulo.
 
@@ -42,7 +43,7 @@ Tailscale se utiliza en la [infraestructura privada de HomeLab](https://github.c
 1. **Cerrar pruebas de acceso.** Documentar recuperación y suspensión con cuentas de prueba antes de abrir nuevas funciones.
 2. **Desarrollar perfiles y portafolios.** Verificar edición por el titular y privacidad de los recursos.
 3. **Habilitar revisión editorial.** Probar borrador, aprobación y reversión antes de publicar un perfil.
-4. **Preparar el lanzamiento controlado.** Comprobar avisos, accesibilidad y calidad; decidir visibilidad después de la revisión.
+4. **Preparar el lanzamiento controlado.** Validar recepción de avisos y accesibilidad; publicar solo tras revisión y autorización.
 
 ## Sugerencias
 
