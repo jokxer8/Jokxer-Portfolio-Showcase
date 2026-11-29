@@ -81,11 +81,6 @@ Este repositorio presenta el proyecto en términos generales. El código fuente 
 
 ### Flujo de acceso
 
-```mermaid
-flowchart LR
-    A["Administrador envía una invitación"] --> B["Colaborador activa la cuenta"]
-    B --> C["Accede al panel privado"]
-    C -.-> D["Publicación de perfiles: aún no habilitada"]
-```
+[Ver el diagrama y las pruebas de Collaborators](docs/jokxer-collaborators/MILESTONES.md#mapa-del-flujo-de-acceso).
 
 El código y los procedimientos internos permanecen en el repositorio privado. No se incluyen secretos ni datos de cuentas. El trabajo utiliza infraestructura existente, con presupuesto adicional de USD 0.

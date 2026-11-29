@@ -40,6 +40,12 @@ Están documentados en la implementación; Bolt reportó el redespliegue y sus v
 - **Pendiente:** ejecutar la acción de suspensión y confirmar cierre de la sesión existente, bloqueo de reingreso y denegación de operaciones directas.
 - Se registró la recepción y activación de una invitación de prueba. La recuperación de acceso por correo y la prueba de suspensión siguen pendientes.
 
+### Mapa del flujo de acceso
+
+![Administración invita; el colaborador activa y abre su panel. Recuperación y suspensión por validar; perfiles públicos en fase futura.](../../assets/diagramas/flujo-collaborators.svg)
+
+El dibujo distingue responsabilidades y estados. La tabla siguiente conserva el criterio de cada prueba.
+
 ### Flujos de prueba
 
 | Flujo | Estado | Criterio |
