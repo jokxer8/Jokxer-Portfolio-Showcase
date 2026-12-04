@@ -13,6 +13,8 @@
 | 7 — Calidad | Seguridad, accesibilidad y rendimiento | Pendiente de validación integral |
 | 8 — Lanzamiento | Visibilidad pública controlada y SEO | Requiere completar fases previas y autorización del propietario |
 
+Antes de pasar a perfiles, guarda una comprobación independiente por cada flujo de [recuperación y suspensión](MILESTONES.md#cómo-cerrar-los-dos-flujos-pendientes). Los avisos son ensayos complementarios y no suben el indicador 3/5.
+
 ## Principios
 
 - Completar flujos verificables por fases.

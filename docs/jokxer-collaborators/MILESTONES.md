@@ -74,7 +74,7 @@ Estos son criterios para una futura validación con una cuenta desechable en un 
 
 | Flujo | Evidencia mínima para marcarlo probado | Caso que no debe pasar |
 |---|---|---|
-| Recuperación de acceso | La cuenta de prueba solicita la recuperación, cambia la credencial y vuelve a entrar desde una sesión nueva. Registrar qué se observó y a qué hora, sin guardar enlaces o secretos. | Un enlace vencido o consumido no debe permitir otro cambio de credencial. |
+| Recuperación de acceso | La cuenta de prueba solicita la recuperación, confirma la llegada al buzón, cambia la credencial y vuelve a entrar desde una sesión nueva. Registrar qué se observó y a qué hora, sin guardar enlaces o secretos. | Un enlace vencido o consumido no debe permitir otro cambio de credencial. |
 | Suspensión | Con una sesión ya abierta, suspender la cuenta de prueba desde el panel administrativo. Comprobar la pérdida de acceso protegido, el bloqueo del reingreso y la denegación de una operación de prueba permitida antes de suspenderla. | Una sesión anterior no debe continuar accediendo a datos u operaciones protegidos tras constatar la revocación. |
 
 Al cerrar cada flujo, registrar el entorno, fecha y resultado de cada comprobación. Hasta entonces, el indicador permanece en **3 de 5 flujos con evidencia**.
@@ -84,10 +84,3 @@ Al cerrar cada flujo, registrar el entorno, fecha y resultado de cada comprobaci
 El sitio personal sigue separado del módulo privado. No se publican perfiles de colaboradores, datos de cuenta, tokens, instrucciones privilegiadas ni detalles internos de infraestructura.
 
 [Volver a la vitrina pública](../../README.md#jokxer-collaborators).
-
-## Siguiente evidencia que ampliaría el indicador
-
-- **Recuperación:** observar correo en el buzón de prueba, recuperar acceso en una sesión nueva y confirmar que el enlace usado no permite repetir el cambio. La pantalla de confirmación no prueba entrega.
-- **Suspensión:** observar rechazo tanto desde una sesión ya abierta como en un nuevo inicio, y confirmar en el servidor que una operación protegida no sigue disponible. El panel de administración por sí solo no demuestra el bloqueo.
-
-Hasta completar ambos casos se mantiene **3 de 5**. La evidencia pública se limita a escenario y resultado, sin correos ni enlaces de acceso. [Ver estado de los cinco flujos](#flujos-de-prueba).
