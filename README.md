@@ -46,6 +46,8 @@ El mapa distingue lo que el visitante recorre de los servicios que mantienen la 
 
 ## Diseño y tecnología
 
+La [reseña de Jokxer.dev](docs/sitio-web.md#reseña-de-una-página-gamer-a-un-portafolio-con-identidad-propia) muestra cómo la antigua página Gamer dio paso a un portafolio de cinco secciones. Incluye los colores por sección y la J ámbar que reconoce el navegador.
+
 La interfaz utiliza secciones independientes, navegación adaptable a móviles, animaciones moderadas y una paleta que distingue cada área. El desarrollo emplea tecnologías actuales de frontend, entre ellas React y TypeScript.
 
 ## Cómo evolucionó el portafolio
