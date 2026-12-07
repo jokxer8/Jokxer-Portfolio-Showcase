@@ -12,6 +12,8 @@ Construir un portafolio web que conecte mi trabajo, intereses y proyectos, y pre
 
 **Corte documental:** 28 de noviembre de 2026 (Santo Domingo; 29 de noviembre UTC). Jokxer.dev permanece en Bolt; el piloto de hosting del NAS es independiente. Collaborators sigue privado, sin perfiles publicados. La revisión de Fase 2 amplió la administración y los avisos, pero la evidencia operativa sigue en **3 de 5 flujos** de la misma cuenta de prueba. Recuperación y suspensión no se dan por aprobadas.
 
+**Evidencia visual del 7 de diciembre:** la [reseña del sitio](docs/sitio-web.md#reseña-de-una-página-gamer-a-un-portafolio-con-identidad-propia) documenta los hitos desde Google Sites, la J de la pestaña y la paleta de las cinco secciones. No cambia el estado de Collaborators.
+
 ## Historia y decisiones por fase
 
 | Fase | Qué hice | Resultado y límite |
