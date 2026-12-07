@@ -19,7 +19,7 @@ El portal académico y el piloto de HomeLab son proyectos separados. Tailscale n
 
 ## Reseña: de una página Gamer a un portafolio con identidad propia
 
-![Comparación ilustrada de la J ámbar de Jokxer.dev, la J dorada con servidores del NAS y la J esmeralda con carpeta de File Transfer; incluye la captura original de las tres pestañas.](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/assets/diagramas/tres-identidades-jokxer.svg?raw=true)
+[Ver los tres diseños originales](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/tres-identidades-jokxer.md).
 
 El punto de partida fue una página en Google Sites enfocada en videojuegos. Cuando pasé a Bolt conservé el trabajo editorial que ya tenía, como la serie de *Most Wanted*, pero no copié el diseño. Construí un portafolio en React que permite saltar entre mis proyectos, mi trayectoria y mis intereses sin mezclar sus contenidos.
 
@@ -28,7 +28,15 @@ El punto de partida fue una página en Google Sites enfocada en videojuegos. Cua
 | Octubre · Base | La versión inicial en Bolt organizó Persona, Profesional y Gamer. El sitio dejó de depender de la estructura del portal Gamer anterior. |
 | 25 de octubre · Dominio e identidad de pestaña | La **J ámbar y dorada sobre negro** sustituyó al icono de Vite. El HTML referencia formatos para pestañas y dispositivos, incluida la variante táctil. |
 | Noviembre · Navegación y servicios | La web pasó a cinco secciones: Personal, Profesional, Gamer, Fútbol y Contacto. Preparé metadatos y sitemap; Resend atiende el correo transaccional. El espacio separado de Collaborators avanzó por invitación y sigue privado. |
-| 7 de diciembre · Evidencia visual | La captura muestra la J del sitio junto a los iconos del panel NAS y File Transfer. Confirma que se distinguen en esa sesión, no que el icono de Jokxer.dev se haya creado ese día. |
+| 7 de diciembre · Evidencia visual | Se incorporaron la captura de la sección Personal y el diseño original de su favicon. Es evidencia del diseño, no una fecha nueva de lanzamiento. |
+
+### La portada y su marca en el navegador
+
+[![Vista real de Personal en Jokxer.dev: retrato a la izquierda, presentación a la derecha y cinco secciones en la navegación](../assets/identidad/jokxer-dev-vista-personal.png)](../assets/identidad/jokxer-dev-vista-personal.png)
+
+*Vista de escritorio de la sección Personal. El retrato y el bloque de presentación organizan la portada en dos columnas; la navegación superior mantiene a la vista las otras cuatro secciones.*
+
+<img src="../assets/identidad/favicon-jokxer.png" alt="Diseño original del favicon: una J ornamental ámbar sobre fondo negro" width="112">
 
 **Qué hace reconocible el diseño.** Un fondo oscuro común mantiene la continuidad. Personal y Contacto usan acentos ámbar, Profesional azul, Gamer verde lima y Fútbol verde bosque. La J de la pestaña permanece estable aunque cambie el color de la sección. El favicon identifica el sitio en el navegador; no es la tarjeta Open Graph que se ve al compartir un enlace.
 
