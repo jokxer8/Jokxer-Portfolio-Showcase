@@ -19,7 +19,7 @@ El portal académico y el piloto de HomeLab son proyectos separados. Tailscale n
 
 ## Reseña: de una página Gamer a un portafolio con identidad propia
 
-[Ver los tres diseños originales](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/tres-identidades-jokxer.md).
+[Ver los tres diseños originales](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/tres-identidades-jokxer.md).
 
 El punto de partida fue una página en Google Sites enfocada en videojuegos. Cuando pasé a Bolt conservé el trabajo editorial que ya tenía, como la serie de *Most Wanted*, pero no copié el diseño. Construí un portafolio en React que permite saltar entre mis proyectos, mi trayectoria y mis intereses sin mezclar sus contenidos.
 
