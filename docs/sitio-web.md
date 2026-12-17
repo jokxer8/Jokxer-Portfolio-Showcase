@@ -2,7 +2,7 @@
 
 [Volver a la vitrina](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Abrir Jokxer.dev](https://jokxer.dev/)
 
-[Ver mapa de la web](../README.md#mapa-de-la-web).
+[Ver mapa de la web](../README.md#mapa-de-la-web) · [Qué se puede comprobar](evidencia-y-alcance.md).
 
 El portafolio reúne Personal, Profesional, Gamer, Fútbol y Contacto. Conserva una identidad visual por sección; Most Wanted tiene una vista interna desde Gamer. La navegación selecciona secciones dentro de la aplicación y no presenta todas como páginas de búsqueda independientes.
 
@@ -19,13 +19,13 @@ El portal académico y el piloto de HomeLab son proyectos separados. Tailscale n
 
 ## Reseña: de una página Gamer a un portafolio con identidad propia
 
-[Ver los tres diseños originales](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/tres-identidades-jokxer.md).
+[Ver la galería de identidades Jokxer](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md).
 
 El punto de partida fue una página en Google Sites enfocada en videojuegos. Cuando pasé a Bolt conservé el trabajo editorial que ya tenía, como la serie de *Most Wanted*, pero no copié el diseño. Construí un portafolio en React que permite saltar entre mis proyectos, mi trayectoria y mis intereses sin mezclar sus contenidos.
 
 | Hito | Qué cambió |
 |---|---|
-| Octubre · Base | La versión inicial en Bolt organizó Persona, Profesional y Gamer. El sitio dejó de depender de la estructura del portal Gamer anterior. |
+| Octubre · Base | La versión inicial en Bolt organizó Personal, Profesional y Gamer. El sitio dejó de depender de la estructura del portal Gamer anterior. |
 | 25 de octubre · Dominio e identidad de pestaña | La **J ámbar y dorada sobre negro** sustituyó al icono de Vite. El HTML referencia formatos para pestañas y dispositivos, incluida la variante táctil. |
 | Noviembre · Navegación y servicios | La web pasó a cinco secciones: Personal, Profesional, Gamer, Fútbol y Contacto. Preparé metadatos y sitemap; Resend atiende el correo transaccional. El espacio separado de Collaborators avanzó por invitación y sigue privado. |
 | 7 de diciembre · Evidencia visual | Se incorporaron la captura de la sección Personal y el diseño original de su favicon. Es evidencia del diseño, no una fecha nueva de lanzamiento. |

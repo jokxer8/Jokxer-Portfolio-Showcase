@@ -10,7 +10,7 @@ Conoce el sitio publicado y el alcance del módulo privado Jokxer Collaborators.
 ![Collaborators: En validación](https://img.shields.io/badge/Collaborators-En%20validaci%C3%B3n-94520B?style=for-the-badge)
 ![Repositorio: Público](https://img.shields.io/badge/Repositorio-P%C3%BAblico-3A4B63?style=for-the-badge)
 
-[🌐 Sitio](https://jokxer.dev/) · [🎨 Diseño](#diseño-y-tecnología) · [👥 Collaborators](#jokxer-collaborators) · [🧪 Evidencia](docs/jokxer-collaborators/MILESTONES.md)
+[🌐 Sitio](https://jokxer.dev/) · [🎨 Diseño](#diseño-y-tecnología) · [👥 Collaborators](#jokxer-collaborators) · [🧪 Evidencia](docs/evidencia-y-alcance.md)
 
 **Ruta de lectura:** [Plan Maestro](PLAN-MAESTRO.md) · [Sitio público y SEO](docs/sitio-web.md)
 
