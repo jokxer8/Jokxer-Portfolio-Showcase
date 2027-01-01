@@ -16,6 +16,8 @@ Conoce el sitio publicado y el alcance del módulo privado Jokxer Collaborators.
 
 </div>
 
+**Vitrina pública · web** · [Mapa de proyectos Jokxer](https://github.com/jokxer8/jokxer8/blob/main/docs/MAPA-DE-PROYECTOS.md) · [Diseño](docs/sitio-web.md) · [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview)
+
 **Tecnologías en uso:** Bolt para el hosting, Cloudflare para el dominio, Google Search Console para SEO y Resend para correo transaccional. [Qué hace cada herramienta](PLAN-MAESTRO.md#tecnologías-y-para-qué-las-uso).
 
 ## El proyecto
